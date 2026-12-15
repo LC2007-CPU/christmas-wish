@@ -1,0 +1,4 @@
+{
+  "_说明": "静态托管（GitHub Pages / Netlify / Cloudflare Pages 等）没有后端，不会自动扫描目录。想把照片挂上树，把图片放进本目录，然后在 photos 数组里写上文件名，例如：\"photos\": [\"1.jpg\", \"photos/2.png\"]。本地用 node server.js 运行时优先读 /api/photos，本文件不起作用。",
+  "photos": []
+}
